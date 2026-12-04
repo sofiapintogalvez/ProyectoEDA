@@ -1,0 +1,2 @@
+dataset,motor,indexing_s,recall,latencia_ms,qps,L,r,w,t
+sift,LoRANN,351.153,0.98,0.922011,1084.59,2048,32,64,1000

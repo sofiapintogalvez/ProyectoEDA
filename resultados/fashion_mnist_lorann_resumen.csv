@@ -1,0 +1,2 @@
+dataset,motor,indexing_s,recall,latencia_ms,qps,L,r,w,t
+fashion_mnist,LoRANN,27.9033,1,0.477417,2094.61,256,32,32,500

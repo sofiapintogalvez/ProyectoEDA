@@ -1,0 +1,2 @@
+dataset,motor,indexing_s,recall,latencia_ms,qps
+fashion_mnist,HNSW,12.2874,0.9996,0.287652,3476.43

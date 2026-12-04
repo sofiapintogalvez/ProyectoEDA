@@ -1,0 +1,2 @@
+dataset,motor,indexing_s,recall,latencia_ms,qps
+sift,HNSW,211.952,0.9708,0.317904,3145.6
